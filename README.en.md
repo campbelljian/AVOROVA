@@ -112,6 +112,10 @@ Historical tests differ in scope, and the current AVOROVA build has not been ret
 
 The V6.0.2 installer has no Windows publisher signature, so Windows may show a prompt during installation. [View installation notes](docs/FAQ.en.md#what-if-i-see-a-security-warning-during-installation).
 
+## Other standalone tools
+
+**[BattleAxLight · GPU lighting](docs/BattleAxLight.en.md)** is a portable lighting tool for the verified Colorful BattleAx RTX 5060 hardware, with nine effects, color and brightness controls, a light switch, and optional startup at sign-in. [Introduction and download](docs/BattleAxLight.en.md). It runs independently of AVOROVA; other GPU models have not been verified.
+
 ## Learn more
 
 - [Website](https://avorova.app/?utm_source=github)

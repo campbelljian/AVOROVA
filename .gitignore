@@ -13,9 +13,13 @@
 !/docs/RELEASE-V6.0.1.md
 !/docs/RELEASE-V6.0.2.md
 !/docs/RELEASE-V6.0.3.md
+!/docs/BattleAxLight.zh-CN.md
+!/docs/BattleAxLight.en.md
 !/assets/
 /assets/*
 !/assets/logo.png
+!/assets/battleaxlight-interface.png
+!/assets/battleaxlight-color-picker.png
 !/assets/website-entry-zh.svg
 !/assets/website-entry-en.svg
 !/assets/appearance-zh.gif
