@@ -2,11 +2,11 @@
 
 [返回仓库首页](../README.md) · 简体中文 · [English](BattleAxLight.en.md)
 
-给已验证的**七彩虹战斧 RTX 5060** 调整 LOGO 灯光的轻量便携工具。选灯效、配颜色、调亮度，再点击应用。它独立运行，不需要安装 AVOROVA 或七彩虹控制中心。
+面向**单张七彩虹 NVIDIA 显卡**，通过已知 `5501` 灯控身份与协议识别的轻量便携工具。选灯效、配颜色、调亮度，再点击应用。它独立运行，不需要安装 AVOROVA 或七彩虹控制中心，不绑定电脑或账户。
 
-**[下载 Windows x64 便携包](https://github.com/campbelljian/AVOROVA/releases/download/battleaxlight-2026.11.29/BattleAxLight-Windows-x64-2026.11.29.zip)** · [发行说明与 SHA256 校验文件](https://github.com/campbelljian/AVOROVA/releases/tag/battleaxlight-2026.11.29)
+**[下载 Windows x64 便携包](https://github.com/campbelljian/AVOROVA/releases/download/battleaxlight-2026.11.29-r2/BattleAxLight-Windows-x64-2026.11.29-r2.zip)** · [发行说明与 SHA256 校验文件](https://github.com/campbelljian/AVOROVA/releases/tag/battleaxlight-2026.11.29-r2)
 
-本次为 **2026-11-29 日期版**，EXE 大小 **188,416 字节（184 KiB）**。程序界面目前为中文；下载包附中英文说明。
+本次为 **2026-11-29 R2 日期版**，EXE 大小 **188,928 字节（184.5 KiB）**。已取消原先固定 5060 设备编号和名称限制，界面标题改为“战斧灯光”。程序界面目前为中文；下载包附中英文说明。
 
 ![BattleAxLight 当前主界面：九种灯效、配色、亮度、速度和独立灯光开关](../assets/battleaxlight-interface.png)
 
@@ -28,12 +28,14 @@
 | 项目 | 当前范围 |
 | --- | --- |
 | 平台 | Windows x64，已安装 .NET Framework 4.8 和 NVIDIA 驱动 |
-| 已验证显卡 | 七彩虹战斧 RTX 5060，且必须匹配下列硬件编号 |
-| 硬件检查 | PCI DeviceID `2D0510DE`、SubsystemID `21007377`、灯控芯片 `5501` |
+| 识别条件 | NVAPI 仅枚举到一张 NVIDIA 显卡；核对 NVIDIA 厂商 `10DE`、七彩虹子厂商 `7377`，再核对已知 `5501` 身份回复、格式和校验和 |
+| 型号与绑定 | 不限制具体 DeviceID、子设备编号或显卡名称；不绑定电脑或账户 |
+| 已实机验证 | 七彩虹战斧 RTX 5060；其他型号尚未实测 |
+| 多卡 | 不支持；检测到多张 NVIDIA 显卡时停止，不自动选卡。Intel / AMD 核显不参与 NVAPI 枚举 |
 | 灯区 | 一个整体灯区，不支持逐灯珠分区跑马 |
 | 权限 | 已在普通用户权限下验证，无需以管理员身份运行 |
 
-**其他型号和同名显卡的其他硬件变体尚未验证。** 程序会核对显卡编号与灯控芯片，不匹配时拒绝发送颜色；不能把这一份测试当成整个 RTX 50 系列通用。
+**取消型号限制，不等于所有显卡都已验证兼容。** 程序只使用既有端口和地址查询已知 `5501` 身份，匹配后才发送既有 RGB / 亮度报文；身份、格式或校验和不匹配时不发送颜色。不扫描其他地址或端口，也不尝试其他控制器协议。`5501` 是协议返回的身份值，不代表已核实芯片外壳型号。当前不能保证整个战斧 50 系列或所有七彩虹显卡都可用。
 
 ## 开始使用
 
@@ -66,7 +68,7 @@ Get-FileHash .\BattleAxLight.exe -Algorithm SHA256
 本次 EXE 的 SHA256：
 
 ```text
-fa120dbcccb1cd7f21b42c72f648be55e04057f31f231307279a4a1f9ca09995
+845c2c71453f53d720b4ee10e5226c501cf10634d82a714ce0abb90d4aba45df
 ```
 
 ZIP 自身的校验值见同一发行页的 `SHA256SUMS`。如需反馈，请通过 [GitHub Issues](https://github.com/campbelljian/AVOROVA/issues) 或 [邮件](mailto:8849412@qq.com)，附上显卡完整型号、Windows 版本、复现步骤与必要截图；请勿附带账号口令或完整个人日志。

@@ -2,11 +2,11 @@
 
 [Repository home](../README.en.md) · [简体中文](BattleAxLight.zh-CN.md) · English
 
-A small portable tool for the LOGO lighting on the **verified Colorful BattleAx RTX 5060** hardware. Choose an effect, colors, and brightness, then apply. It runs independently of AVOROVA and does not require Colorful Control Center.
+A small portable tool for **a single Colorful NVIDIA GPU**, identified through the known `5501` lighting identity and protocol. Choose an effect, colors, and brightness, then apply. It runs independently of AVOROVA, does not require Colorful Control Center, and has no computer or account binding.
 
-**[Download the Windows x64 portable ZIP](https://github.com/campbelljian/AVOROVA/releases/download/battleaxlight-2026.11.29/BattleAxLight-Windows-x64-2026.11.29.zip)** · [Release notes and SHA256 checksums](https://github.com/campbelljian/AVOROVA/releases/tag/battleaxlight-2026.11.29)
+**[Download the Windows x64 portable ZIP](https://github.com/campbelljian/AVOROVA/releases/download/battleaxlight-2026.11.29-r2/BattleAxLight-Windows-x64-2026.11.29-r2.zip)** · [Release notes and SHA256 checksums](https://github.com/campbelljian/AVOROVA/releases/tag/battleaxlight-2026.11.29-r2)
 
-This is the **2026-11-29 date-labelled release**. The EXE is **188,416 bytes (184 KiB)**. The application UI is currently Chinese; Chinese and English instructions are included.
+This is the **2026-11-29 R2 date-labelled release**. The EXE is **188,928 bytes (184.5 KiB)**. The fixed RTX 5060 device-ID and name restrictions have been removed; the interface title is now “战斧灯光” (BattleAx Lighting). The UI is currently Chinese; Chinese and English instructions are included.
 
 ![Current Chinese BattleAxLight interface with nine effects, colors, brightness, speed, and a light switch](../assets/battleaxlight-interface.png)
 
@@ -28,12 +28,14 @@ This is the **2026-11-29 date-labelled release**. The EXE is **188,416 bytes (18
 | Item | Current scope |
 | --- | --- |
 | Platform | Windows x64 with .NET Framework 4.8 and an installed NVIDIA driver |
-| Verified GPU | Colorful BattleAx RTX 5060, matching the identifiers below |
-| Hardware checks | PCI DeviceID `2D0510DE`, SubsystemID `21007377`, lighting controller `5501` |
+| Identification | NVAPI must enumerate exactly one NVIDIA GPU; NVIDIA vendor `10DE`, Colorful subsystem vendor `7377`, then the known `5501` identity response, format, and checksum must match |
+| Model and binding | No fixed DeviceID, subsystem device-ID, GPU-name, computer, or account restriction |
+| Tested on real hardware | Colorful BattleAx RTX 5060 only; other models remain untested |
+| Multiple GPUs | Unsupported; stops if NVAPI enumerates multiple NVIDIA GPUs. Intel / AMD integrated graphics are not part of NVAPI enumeration |
 | Lighting zones | One overall zone; no individual-LED chase effects |
 | Permissions | Tested as a standard user; running as administrator is not required |
 
-**Other models and other hardware variants bearing the same model name have not been verified.** The application checks the GPU identifiers and lighting controller before sending colors. This is not a compatibility claim for the entire RTX 50 series.
+**Removing model restrictions does not establish compatibility with every GPU.** The tool queries the known `5501` identity using the existing port and address, then sends the existing RGB / brightness packet only after a matching response. It refuses colors if the identity, format, or checksum fails. It does not scan other ports/addresses or try other protocols. `5501` is a protocol-returned identity, not a verified chip-package marking. Compatibility with the entire BattleAx 50 series or all Colorful GPUs is not guaranteed.
 
 ## Getting started
 
@@ -66,7 +68,7 @@ Get-FileHash .\BattleAxLight.exe -Algorithm SHA256
 Expected EXE SHA256:
 
 ```text
-fa120dbcccb1cd7f21b42c72f648be55e04057f31f231307279a4a1f9ca09995
+845c2c71453f53d720b4ee10e5226c501cf10634d82a714ce0abb90d4aba45df
 ```
 
 The release's `SHA256SUMS` file contains the checksum for the ZIP itself. Report issues through [GitHub Issues](https://github.com/campbelljian/AVOROVA/issues) or [email](mailto:8849412@qq.com), with the full GPU model, Windows version, reproduction steps, and relevant screenshots. Do not include account credentials or complete personal logs.

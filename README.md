@@ -114,7 +114,7 @@ V6.0.2 安装包尚未添加 Windows 发布者签名，安装时可能出现系�
 
 ## 其他独立工具
 
-**[BattleAxLight · 战斧显卡灯光](docs/BattleAxLight.zh-CN.md)**：面向已验证七彩虹战斧 RTX 5060 的便携灯效工具，提供九种灯效、调色、亮度、独立灯光开关和可选登录自启。[查看介绍与下载](docs/BattleAxLight.zh-CN.md)。它独立运行，无需安装 AVOROVA；其他显卡型号尚未验证。
+**[BattleAxLight · 战斧显卡灯光](docs/BattleAxLight.zh-CN.md)**：面向单张七彩虹 NVIDIA 显卡，按已知 `5501` 灯控协议识别的便携工具，提供九种灯效、调色、亮度、独立灯光开关和可选登录自启。[查看介绍与下载](docs/BattleAxLight.zh-CN.md)。它独立运行，无需 AVOROVA，不绑定电脑或账户，也不限定具体显卡型号；当前实机仍只验证过战斧 RTX 5060，其他型号尚未实测，多张 NVIDIA 显卡不支持。
 
 ## 了解更多
 
