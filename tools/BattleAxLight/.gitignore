@@ -1,0 +1,31 @@
+# Generated executables and build output. The source icon and manifest are tracked.
+*.exe
+*.pdb
+/bin/
+/obj/
+/dist/
+/artifacts/
+
+# Personal runtime state beside the executable.
+/settings.json
+/settings.json.*
+/last-result.json
+/*.log
+/*.tmp
+/*.lnk
+
+# Output from optional diagnostics and verification hosts.
+/preview.png
+/picker-preview.png
+/compact-live-check.png
+/studio-smoke.json
+/performance-*.json
+/ui-checks.txt
+/verification/*-fixture-*/
+/verification/*-release/
+
+# Local credentials must not be committed.
+/.env
+/.env.*
+*.pfx
+*.p12

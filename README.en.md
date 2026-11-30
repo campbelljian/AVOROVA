@@ -114,7 +114,7 @@ The V6.0.2 installer has no Windows publisher signature, so Windows may show a p
 
 ## Other standalone tools
 
-**[BattleAxLight · GPU lighting](docs/BattleAxLight.en.md)** is a portable tool for a single Colorful NVIDIA GPU, identified through the known `5501` lighting protocol. It offers nine effects, color and brightness controls, a light switch, and optional startup at sign-in. [Introduction and download](docs/BattleAxLight.en.md). It runs independently of AVOROVA, has no computer/account binding or fixed model restriction. Only the BattleAx RTX 5060 has been tested on real hardware; other models are unverified, and multiple NVIDIA GPUs are unsupported.
+**[BattleAxLight · GPU lighting](docs/BattleAxLight.en.md)** is a portable tool for one Colorful NVIDIA GPU with the known `5501` lighting protocol. Nine effects, colors, brightness, a light switch and optional startup. [Guide and download](docs/BattleAxLight.en.md) · [GPU-only source (GPL-2.0-or-later)](tools/BattleAxLight). The update adds a breathing glow floor and smooth color transitions; no fan-lighting implementation is included. No computer/account binding or fixed model restriction. Only the BattleAx RTX 5060 has been tested on real hardware; multiple NVIDIA GPUs are unsupported.
 
 ## Learn more
 

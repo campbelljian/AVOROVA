@@ -1,0 +1,3 @@
+# Keep the current byte-level source/checksum baseline unchanged on Windows.
+# Disabling EOL conversion does not disable ordinary text diffs.
+* -text

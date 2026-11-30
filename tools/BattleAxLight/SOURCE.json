@@ -1,0 +1,116 @@
+{
+  "variant": "GPU-only",
+  "release": "battleaxlight-gpu-2026.11.30",
+  "exe": {
+    "bytes": 189440,
+    "sha256": "d3eb55b429d948a2806912c015c83de03d81eddabc62062568552f17ca029a22"
+  },
+  "license": "GPL-2.0-or-later",
+  "scope": "This BattleAxLight subtree and its corresponding release only; not AVOROVA.",
+  "runtimeBuildTestResourcesUnmodified": true,
+  "publicationOnlyChanges": [
+    "README.md",
+    "使用说明.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "SOURCE.json"
+  ],
+  "filesExcludingThisManifest": {
+    ".gitattributes": {
+      "bytes": 150,
+      "sha256": "cd8f4d12dbaf743b55f10ddec0ed3d1dd5353ed43b147021d62be158a2c387bc"
+    },
+    ".gitignore": {
+      "bytes": 540,
+      "sha256": "9e6302f90f577f11e5efd4d383f22d7803fad37816e6398d46bd3d4eb2fddfcb"
+    },
+    "BattleAxLight.ico": {
+      "bytes": 107093,
+      "sha256": "ccac64bb244e9b782ab060113e940d9acb74c68a6800f61659fc430c5a1d3cb3"
+    },
+    "Build.ps1": {
+      "bytes": 3427,
+      "sha256": "88733f770dcb6b291a2e916fe667fe33aebf4b9fec897877f70e27cfc865f1ae"
+    },
+    "LICENSE": {
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3"
+    },
+    "README.md": {
+      "bytes": 3266,
+      "sha256": "7b876cc43c6a8cb90f20e1a361d83d93537ae3026b0fd83ac7f89ab89e95a1b3"
+    },
+    "SHA256.txt": {
+      "bytes": 1084,
+      "sha256": "b3e6599b8c56c6174074a0bd6a3f5f21ef89337aef11ed2ddb820e3382074f71"
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "bytes": 1751,
+      "sha256": "463afc303ba437b78fe89494a0ba676e9b7d4d58d95f6b6a4c4f2385c6ff2b6d"
+    },
+    "使用说明.md": {
+      "bytes": 1337,
+      "sha256": "4f4ec0f935369e57ed7730ecaa26c80d7ddc805cdf40790b63ebbe66c38077f4"
+    },
+    "assets/app-icon.png": {
+      "bytes": 1378239,
+      "sha256": "a56ea36c35809f9c133a7aae521f4ae9b45757c9012dec6413829ee055550ce1"
+    },
+    "src/app.manifest": {
+      "bytes": 598,
+      "sha256": "d1ec292edf72d0d0f4f86c90af2ce0af14885ee1bbebee6a11adcf1f27940b79"
+    },
+    "src/ColorPicker.cs": {
+      "bytes": 9529,
+      "sha256": "f94d38b701ac687ff2802bb8e97eafd632bf5a5bc95a6b701a5de8d4704a4ac1"
+    },
+    "src/EffectEngine.cs": {
+      "bytes": 5120,
+      "sha256": "488c2d743df871b2f3bc77dede0943036390ac2d5944bfcabdd0cbe40a0374a7"
+    },
+    "src/Effects.cs": {
+      "bytes": 9716,
+      "sha256": "52ac2456d17b875947124012a8d5f3b58a483c0e7fc361e77e8d8640ba84eecd"
+    },
+    "src/Lighting.cs": {
+      "bytes": 17267,
+      "sha256": "2a43e290c1282f3e171c6b522f032b62d7e7f4469cee7847413a02b2508958be"
+    },
+    "src/MainForm.cs": {
+      "bytes": 13619,
+      "sha256": "fde46a0efa692906cb50c6af2d390c4d4ae98ab6773918c25c8087eabfc9890b"
+    },
+    "src/Program.cs": {
+      "bytes": 12256,
+      "sha256": "54e0e8723a7c480f69cbf6f45233d8a7c93edec1b9acbbc52364b64780f9af73"
+    },
+    "src/Settings.cs": {
+      "bytes": 5613,
+      "sha256": "1870b2b949d3deb3434bd0a568ed3de1a07d8aa11851e4a87ec4f102365c238c"
+    },
+    "src/Theme.cs": {
+      "bytes": 17498,
+      "sha256": "fb7ebe0459d7701862ca51a0a200a3b8a3fe4aed4260d769930b73c09e263ecf"
+    },
+    "verification/OptimizationChecks.cs": {
+      "bytes": 9428,
+      "sha256": "b72dac062b3ce4c2c66fd90bc34c0594ebdf0f021bb48e3b4451646ff9a2aea4"
+    },
+    "verification/PerformanceProbe.cs": {
+      "bytes": 10345,
+      "sha256": "3cb5a54069cfe51c9e227e2dfde5d2266d53a4ec0c3a965194c83a8bb2900ce1"
+    },
+    "verification/ProcessSampler.cs": {
+      "bytes": 2301,
+      "sha256": "aa8b5c16f1c041146b22287b3a14f23c4a8d1736c33083effe5a7c3c4fbe6afa"
+    },
+    "verification/StorageChecks.cs": {
+      "bytes": 4884,
+      "sha256": "568f2b3226fbcca04a82ae0539e451e5f0b84419920f6436b1d74630d356ebd6"
+    },
+    "verification/StudioUiChecks.cs": {
+      "bytes": 22257,
+      "sha256": "7bd160134df6f83680c2634ef38a09e357f2e2391f6c03172fcfb9472086a3fe"
+    }
+  }
+}

@@ -4,6 +4,9 @@
 !/.gitattributes
 !/README.md
 !/README.en.md
+!/tools/
+/tools/*
+!/tools/BattleAxLight/
 !/docs/
 /docs/*
 !/docs/FAQ.zh-CN.md
